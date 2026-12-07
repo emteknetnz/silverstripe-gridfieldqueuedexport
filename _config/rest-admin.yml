@@ -1,0 +1,10 @@
+---
+Name: gridfieldqueuedexport-rest-admin
+---
+SilverStripe\Admin\Api\ActionRegistry:
+  actions:
+    - name: export
+      classes: [SilverStripe\CMS\Model\SiteTree]
+      can: canView
+      collection: true
+      handler: SilverStripe\GridfieldQueuedExport\Api\ExportHandler
